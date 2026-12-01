@@ -21,7 +21,6 @@ class InvoiceController extends Controller
     private const TITLE = 'HS Order Group PO';
     private const COLOR = 'FF935B33'; // coklat
 
-    /** Dipanggil dari form modal "Buat Faktur" (tombol PDF / Excel). */
     public function store(Request $request, CustomerOrder $order)
     {
         $data = $request->validate([
